@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>לטם כהן גיליס | אימון ליצירת זוגיות ואימון זוגי</title>
+<meta name="description" content="אימון ליצירת זוגיות ואימון וייעוץ זוגי, למי שקשה להם להביא את עצמם לאהבה כמו שהם. בתל אביב או אונליין. מתחילים בשיחת טלפון קצרה.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="תמיד אהבתי בשקט, ומהצד">
+<meta property="og:description" content="לטם כהן גיליס, אימון ליצירת זוגיות ואימון וייעוץ זוגי.">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="theme-color" content="#F6F0E4">
+<link rel="icon" href="assets/logo.png">
+<style>
+@font-face{font-family:Heebo;src:url(assets/heebo-hebrew.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Heebo;src:url(assets/heebo-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-200B,U+2011-206F}
+:root{--forest:#2C4636;--deep:#22382B;--sage:#DCE5D5;--sky:#CFE3E1;--cream:#F6F0E4;--gold:#EBC06A;--clay:#A64F2E;--ink:#26352C;--soft:#56655B}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{font:400 19px/1.75 Heebo,Arial,sans-serif;color:var(--ink);background:var(--cream);overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px;border-radius:8px}
+.green :focus-visible{outline-color:var(--gold)}
+.skip{position:absolute;top:-90px;inset-inline-start:16px;background:var(--forest);color:#fff;padding:10px 18px;z-index:9}
+.skip:focus{top:8px}
+.w{width:min(1140px,100% - 48px);margin-inline:auto}
+section{padding-block:88px;position:relative}
+h1,h2{font-weight:300;line-height:1.14;text-wrap:balance;color:var(--forest)}
+h1{font-size:clamp(46px,7vw,92px);line-height:1.05;font-weight:200}
+h2{font-size:clamp(34px,4.8vw,58px);margin-bottom:20px}
+h3{font-size:25px;font-weight:500;line-height:1.3;color:var(--forest)}
+h1 b,h2 b{font-weight:600}
+.lead{max-width:600px}
+.ph{background:#F7DFA6;color:var(--ink);border-radius:4px;padding:0 6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:12px 30px;border:0;border-radius:999px;background:var(--clay);color:#fff;font:500 19px/1.25 Heebo,Arial,sans-serif;text-decoration:none;text-align:center;cursor:pointer;transition:background-color .2s}
+.btn:hover{background:#8E4024}
+
+/* hero */
+header{position:absolute;inset-inline:0;top:22px;z-index:2}
+header .w{display:flex;justify-content:space-between;align-items:center}
+header img{width:92px}
+header a.t{font-weight:500;text-underline-offset:6px}
+.hero{padding-block:120px 90px}
+.hero .w{display:grid;grid-template-columns:1.08fr 1fr;gap:56px;align-items:center;min-height:min(620px,calc(100svh - 210px))}
+.hero p{font-size:21px;line-height:1.65;max-width:480px;margin:24px 0 32px}
+.hero small{display:block;font-size:16px;color:var(--soft);margin-top:14px}
+.blob{position:relative;isolation:isolate}
+.blob::before{content:"";position:absolute;inset:-5% -5% 4% 6%;z-index:-1;background:var(--gold);border-radius:58% 42% 47% 53%/44% 56% 44% 56%}
+.blob img{width:100%;aspect-ratio:1/1.04;object-fit:cover;border-radius:46% 54% 58% 42%/52% 45% 55% 48%}
+
+/* said / unsaid */
+.say{background:var(--sage);border-radius:50% 50% 0 0/70px 70px 0 0;padding-top:120px}
+.say .top{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:42px}
+.say h2{margin:0;max-width:620px}
+.sw{display:inline-flex;background:var(--cream);border-radius:999px;padding:5px;flex:none}
+.sw button{border:0;background:none;font:500 18px/1.2 Heebo,Arial,sans-serif;color:var(--ink);padding:14px 24px;border-radius:999px;cursor:pointer;transition:background-color .3s,color .3s}
+.sw button[aria-pressed=true]{background:var(--forest);color:#fff}
+.pairs{list-style:none;padding:0}
+.pairs li{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center;border-top:1px solid #B4C4AD;padding:26px 0;min-height:128px}
+.pairs span{color:var(--soft)}
+.pairs div{display:grid}
+.pairs p{grid-area:1/1;align-self:center;font-size:clamp(24px,3.1vw,38px);line-height:1.28;font-weight:300;transition:opacity .5s,transform .5s;text-wrap:balance}
+.pairs .in{color:var(--clay);font-weight:500}
+.pairs p.out,.say.heart .pairs p.in{opacity:1;transform:none}
+.pairs p.in,.say.heart .pairs p.out{opacity:0;transform:translateY(8px)}
+
+/* story */
+.green{background:var(--forest);color:#EDF0E6}
+.green h2,.green h3{color:#fff}
+.story{border-radius:50% 50% 0 0/70px 70px 0 0;margin-top:-70px;padding-top:130px}
+.say{padding-bottom:140px}
+.two{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;align-items:start}
+.two h2{position:sticky;top:48px}
+.two p+p{margin-top:20px}
+.wide{margin:72px 0;width:100%;aspect-ratio:2.1;object-fit:cover;border-radius:42% 58% 50% 50%/16% 20% 14% 18%}
+.pull{font-size:clamp(29px,4.3vw,52px);line-height:1.28;font-weight:200;max-width:940px;margin:0 auto;text-align:center;text-wrap:balance;color:#fff}
+.pull b{font-weight:500;color:var(--gold)}
+.now{max-width:640px;margin:64px auto 0}
+.now p+p{margin-top:20px}
+
+/* tracks */
+.tracks{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:42px}
+.tr{padding:44px 40px 40px;display:flex;flex-direction:column}
+.tr:first-child{background:var(--sage);border-radius:90px 28px 28px 28px}
+.tr:last-child{background:var(--sky);border-radius:28px 90px 28px 28px}
+.tr svg{width:92px;height:60px;margin-bottom:20px}
+.tr h3{font-size:31px;font-weight:400;margin-bottom:10px}
+.tr ul{padding:0;list-style:none;margin:20px 0 26px}
+.tr li{padding:11px 0;border-top:1px solid rgba(44,70,54,.2);line-height:1.5}
+.tr dl{margin:auto 0 26px;background:rgba(255,255,255,.55);border-radius:20px;padding:16px 22px}
+.tr dl div{display:flex;gap:12px;padding:5px 0}
+.tr dt{flex:0 0 84px;color:var(--soft)}
+.tr dd{margin:0;font-weight:500}
+
+/* path */
+.path{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:42px}
+.path svg{width:72px;height:72px;margin-bottom:18px}
+.path h3{margin-bottom:6px;font-size:22px}
+.path p{line-height:1.6;font-size:18px}
+
+.words{background:var(--sky)}
+.msgs{columns:3;column-gap:24px;margin-top:32px}
+.msgs blockquote{break-inside:avoid;margin:0 0 24px;background:#fff;border-radius:22px 4px 22px 22px;padding:22px 24px;font-size:18px;line-height:1.6}
+.words .big{margin:0 0 12px;font-size:clamp(28px,4.2vw,50px);line-height:1.25;font-weight:300;color:var(--forest);max-width:950px;text-wrap:balance}
+
+.about{display:grid;grid-template-columns:.8fr 1fr;gap:72px;align-items:center}
+.about .blob{max-width:400px}
+.about .blob::before{background:var(--clay)}
+.about ul{padding:0;list-style:none;margin-top:20px}
+.about li{border-top:1px solid #DDD3BF;padding:10px 0}
+
+.faqs{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:32px;align-items:start}
+.faqs h3{margin-bottom:12px}
+details{border-top:1px solid #DDD3BF}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:17px 0;font-weight:500;line-height:1.45;min-height:56px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:11px;height:11px;border-inline-end:2px solid var(--clay);border-bottom:2px solid var(--clay);transform:rotate(-45deg);flex:none;margin:0 6px;transition:transform .2s}
+details[open] summary::after{transform:rotate(135deg)}
+details p{padding-bottom:20px;font-size:18px}
+
+.call{border-radius:50% 50% 0 0/70px 70px 0 0;padding:130px 0 0}
+.call .g{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+form{background:var(--cream);color:var(--ink);border-radius:28px 80px 28px 28px;padding:40px}
+form :focus-visible{outline-color:var(--clay)}
+label,legend{font-weight:500;display:block;margin-bottom:6px;padding:0}
+input[type=text],input[type=tel]{width:100%;min-height:54px;border:1px solid #8C9A8F;border-radius:14px;background:#fff;font:400 18px Heebo,Arial,sans-serif;padding:10px 16px;margin-bottom:18px;color:var(--ink);text-align:right}
+fieldset{border:0;padding:0;margin-bottom:20px}
+fieldset label{font-weight:400;display:flex;align-items:center;gap:10px;min-height:44px;margin:0;cursor:pointer}
+input[type=radio],input[type=checkbox]{width:21px;height:21px;accent-color:var(--clay);flex:none}
+.ok{font-weight:400;font-size:16px;line-height:1.5;display:flex;gap:10px;align-items:flex-start;margin-bottom:20px}
+form .btn{width:100%}
+#msg{margin-top:14px;font-weight:500}
+footer{background:url(assets/meadow.svg) top center/1600px 90px repeat-x;margin-top:40px;padding-top:89px}
+footer .in{background:var(--deep);padding:22px 0;font-size:16px}
+footer .w{display:flex;flex-wrap:wrap;gap:6px 26px}
+footer a{padding:4px 0}
+.bar{display:none}
+
+@media (max-width:1000px){.path{grid-template-columns:1fr 1fr}.msgs{columns:2}.two,.about,.call .g{gap:42px}.hero .w{gap:36px}.tr{padding:36px 28px 28px}}
+@media (max-width:760px){
+ body{font-size:18px}
+ section{padding-block:64px}
+ header{top:12px}header img{width:84px;height:88px;object-fit:contain;background:var(--cream);border-radius:14px;padding:12px}
+ header .t{color:var(--ink);background:rgba(246,240,228,.9);border-radius:999px;padding:6px 16px;text-decoration:none;font-size:16px}
+ .hero{padding-block:0 56px}
+ .hero .w{grid-template-columns:1fr;gap:20px;min-height:0}
+ .hero .blob{order:-1;margin-inline:-24px}
+ .hero .blob::before{inset:0 0 -9px;border-radius:0 0 50% 50%/0 0 58px 58px}
+ .hero .blob img{aspect-ratio:auto;height:min(43svh,370px);object-position:50% 20%;border-radius:0 0 50% 50%/0 0 58px 58px}
+ h1{font-size:clamp(43px,12.6vw,60px)}
+ .hero p{font-size:18px;line-height:1.55;margin:12px 0 18px}
+ .hero .btn,.tr .btn{width:100%}
+ .hero small{margin-top:8px}
+ .say,.story,.call{border-radius:50% 50% 0 0/36px 36px 0 0}
+ .say{padding-block:80px 100px}.story{margin-top:-36px;padding-top:88px}.call{padding-top:88px}
+ .sw{width:100%}.sw button{flex:1;padding:14px 8px}
+ .pairs li{grid-template-columns:1fr;gap:6px;min-height:0;padding:20px 0}
+ .two,.tracks,.about,.faqs,.call .g{grid-template-columns:1fr}
+ .two{gap:12px}.two h2{position:static}
+ .wide{aspect-ratio:1.25;margin:48px 0;object-position:35% 50%}
+ .now{margin-top:48px}
+ .faqs{gap:36px}
+ .path{grid-template-columns:1fr;gap:26px}
+ .path li{display:grid;grid-template-columns:62px 1fr;column-gap:18px}
+ .path svg{width:56px;height:56px;grid-row:1/3;margin:0}
+ .msgs{columns:1}
+ .about .blob{max-width:290px}
+ form{padding:28px 22px;border-radius:28px 56px 28px 28px}
+ .bar{display:block;position:fixed;z-index:5;inset-inline:0;bottom:0;background:var(--cream);padding:10px 16px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
+ .bar.on{transform:none;visibility:visible}.bar .btn{width:100%;min-height:52px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<header><div class="w"><img src="assets/logo.png" width="339" height="360" alt="לטם כהן גיליס"><a class="t" href="#story">הסיפור שלי</a></div></header>
+<main id="main">
+
+<section class="hero" id="top"><div class="w">
+  <div>
+    <h1>תמיד אהבתי <b>בשקט, ומהצד.</b></h1>
+    <p>אני לטם, ושנים הסתרתי את מה שהלב שלי רצה. היום אני מלווה רווקים, רווקות וזוגות שקשה להם להביא את עצמם לאהבה כמו שהם.</p>
+    <a class="btn" href="#call">לתיאום שיחת טלפון קצרה</a>
+    <small>שיחת היכרות, ללא עלות</small>
+  </div>
+  <div class="blob"><img src="assets/lotem-hero.webp" width="1300" height="1313" fetchpriority="high" alt="לטם כהן גיליס יושב ומחייך בחלל עם קירות עץ"></div>
+</div></section>
+
+<section class="say" id="say"><div class="w">
+  <div class="top">
+    <h2>יש מה שאומרים בקול, ויש מה <b>שנשאר בלב</b></h2>
+    <div class="sw" role="group" aria-label="מה להציג">
+      <button type="button" aria-pressed="true" data-m="out">בקול</button><button type="button" aria-pressed="false" data-m="in">בלב</button>
+    </div>
+  </div>
+  <ul class="pairs">
+    <li><span>אחרי דייט טוב</span><div><p class="out">"היה נחמד, נדבר."</p><p class="in">"היה לי כל כך כיף, ונבהלתי להגיד את זה."</p></div></li>
+    <li><span>בסלון, אחרי ריב</span><div><p class="out">"הכול בסדר, לא משנה."</p><p class="in">"זה כבר הרבה זמן לא בסדר, ואין לי מושג איך להתחיל לדבר."</p></div></li>
+    <li><span>בארוחת שישי</span><div><p class="out">"טוב לי לבד."</p><p class="in">"אני רוצה אהבה, ומפחיד אותי לרצות אותה."</p></div></li>
+  </ul>
+</div></section>
+
+<section class="green story" id="story"><div class="w">
+  <div class="two">
+    <h2>שנים חייתי עם <b>רצונות מנוגדים</b></h2>
+    <div>
+      <p>לאורך השנים היו נשים וגברים שהלב שלי כמה אליהם, אבל אף פעם לא עשיתי עם זה משהו.</p>
+      <p>כלפי חוץ ידעתי שאני צריך להימשך לנשים, אבל המצפן הפנימי שלי היה כמה לגברים. זה יצר אצלי בלבול מאוד עמוק, ושנים שבהן לא הקשבתי לאמת הפנימית שלי.</p>
+      <p>כל נושא שקשור לאהבה, זוגיות ומיניות היה מושתק אצלי. העדפתי לא להתעסק בו, ולא לשאול שאלות עמוקות מדי.</p>
+      <p>עמוק בתוכי ידעתי, עם המון כאב, שאני נמשך לגברים. שנים ניסיתי להדוף את זה ממני, ולהאמין שיום אחד זה יעבור ואוכל להקים משפחה עם אישה.</p>
+    </div>
+  </div>
+  <img class="wide" src="assets/lotem-writing.webp" width="1600" height="892" loading="lazy" alt="לטם שוכב על מזרן וכותב במחברת, ליד חלון">
+  <p class="pull">להסתכל בעיניים, לדבר את מה שקורה בלב ולחשוף את הכמיהות העמוקות שלי, <b>יגרום לכולם לדעת מי אני באמת.</b> אז תמיד שמרתי על הלב שלי.</p>
+  <div class="now">
+    <p>בגיל 20, חצי שנה אחרי שהתגייסתי, החלטתי לקלף שכבה עבה שהצטברה במשך שנים ולצאת מהארון, מול עצמי ומול העולם. זה היה אחד הדברים הכי קשים שעשיתי.</p>
+    <p>כשהתחלתי להתבונן בעבר שלי מתוך סקרנות, הבנתי שפחדתי לרצות את זה. והבנתי שנער שגדל בתחושה שהוא צריך להסתיר חלק גדול ממה שמתחולל בו, לומד להשתיק קולות בתוכו ולברוח ממה שמאיים עליהם.</p>
+    <p>היום אני בן זוג לפרטנר המיוחד שלי, וממשיך לחקור ולהבין. ומהמקום הזה אני מלווה אחרים.</p>
+  </div>
+</div></section>
+
+<section id="work"><div class="w">
+  <h2>לבד או ביחד, <b>להביא את עצמך</b></h2>
+  <p class="lead">שני תהליכים, עם אותה התחלה: מקום שאפשר לדבר בו בכנות.</p>
+  <div class="tracks">
+    <article class="tr">
+      <svg viewBox="0 0 92 60" aria-hidden="true"><circle cx="62" cy="30" r="28" fill="#A64F2E"/></svg>
+      <h3>אימון ליצירת זוגיות</h3>
+      <p>תהליך אישי למי שבשלים להיכנס לזוגיות. נעמיק בערכים ובצרכים שלך, נשנה דפוסי חשיבה והתנהגות שמעכבים אותך, ונסתכל יחד על הדייטים ועל הדרך שבה רואים אותך באפליקציות.</p>
+      <ul>
+        <li>יוצאים לדייטים, וזה לא מתקדם לשום מקום</li>
+        <li>חוזרים שוב לאותם סוגי אנשים</li>
+        <li>יש פחד מדחייה או קושי באינטימיות</li>
+        <li>רוצים להרגיש יותר אותנטיים בדייטים</li>
+      </ul>
+      <dl><div><dt>מפגש</dt><dd>פעם בשבוע, 55 דקות</dd></div><div><dt>איפה</dt><dd>תל אביב או אונליין</dd></div><div><dt>בין לבין</dt><dd>סיכום אחרי כל מפגש, וזמינות בוואטסאפ</dd></div></dl>
+      <a class="btn" href="#call" data-pick="single">לתיאום שיחת טלפון קצרה</a>
+    </article>
+    <article class="tr">
+      <svg viewBox="0 0 92 60" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="#A64F2E"/><circle cx="62" cy="30" r="28" fill="#EBC06A"/><path d="M46 7a28 28 0 0 1 0 46a28 28 0 0 1 0-46Z" fill="#2C4636"/></svg>
+      <h3>אימון וייעוץ זוגי</h3>
+      <p>תהליך לזוגות שרוצים לשים את הזוגיות שלהם במקום הראשון. מרחב בטוח לשניכם להביא את עצמכם, להקשיב ולהבין, עם כלים לתקשורת, נשימה ועבודה דרך הגוף.</p>
+      <ul>
+        <li>יש אהבה, אבל משהו בתקשורת לא עובד</li>
+        <li>חוזרים שוב ושוב לאותם ריבים</li>
+        <li>מרגישים ריחוק או ירידה בחיבור הרגשי</li>
+        <li>קשה להביע צרכים, רגשות או גבולות</li>
+      </ul>
+      <dl><div><dt>מפגש</dt><dd>פעם בשבוע, שעה וחצי</dd></div><div><dt>איפה</dt><dd>תל אביב או אונליין</dd></div><div><dt>התאמה</dt><dd>לדינמיקה ולצרכים של כל אחד מכם</dd></div></dl>
+      <a class="btn" href="#call" data-pick="couple">לתיאום שיחת טלפון קצרה</a>
+    </article>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="w">
+  <h2>איך מתחילים</h2>
+  <ol class="path">
+    <li><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="34" fill="#E6DAC2"/><path d="M36 2a34 34 0 0 1 0 68a46 46 0 0 0 0-68Z" fill="#A64F2E"/></svg><h3>שיחת טלפון קצרה</h3><p>מכירים, ובודקים יחד אם התהליך מתאים לכם.</p></li>
+    <li><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="34" fill="#E6DAC2"/><path d="M36 2a34 34 0 0 1 0 68Z" fill="#A64F2E"/></svg><h3>מחליטים</h3><p>לצאת לדרך מתוך רצון ומחויבות שלכם.</p></li>
+    <li><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="34" fill="#E6DAC2"/><path d="M36 2a34 34 0 0 1 0 68a46 46 0 0 1 0-68Z" fill="#A64F2E"/></svg><h3>נפגשים ומתרגלים</h3><p>מפגש בכל שבוע, ותרגול בבית שמכניס את זה לחיים עצמם.</p></li>
+    <li><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="34" fill="#A64F2E"/></svg><h3>מרגישים אחרת</h3><p>הצלחות קטנות שמצטברות לשינוי גדול.</p></li>
+  </ol>
+</div></section>
+
+<section class="words"><div class="w">
+  <p class="big">"המרחב אפשר לי להיות אני בלי שום מגננות ומסכות"</p>
+  <p>מתוך הודעות שקיבלתי ממתאמנים וממתאמנות</p>
+  <div class="msgs">
+    <blockquote>רוצה להגיד תודה לך תודה 🙏🏻 לאורך כל הדרך בשעה השבועית שלנו הרגשתי שהגעתיי למקום מבטחים.<br>המרחב אפשר לי להיות אני בלי שום מגננות ומסכות ולהפתח בצורה אמיתית וכנה זה גרם לדברים לצוף וגיליתי על עצמי הרבה חלקים שהיו מוסתרים לי</blockquote>
+    <blockquote>התעכבת על הפרטים הקטנים, שמאחוריהם הסתתרו להם אסימונים גדולים שעזרו לי לזכות בעוד מודעות לעצמי בכל פעם.<br>לא וויתרת לי בכל סוף מפגש לעשות צעד אחד קטן לעבר המטרות שלי, ואני ממש מודה לך על זה.<br>הרגשתי מאוד בנוח איתך, לדבר על דברים שלא אמרתי בקול אולי אף פעם, תודה רבה עליך!</blockquote>
+    <blockquote>היי לטם יקר!!<br>רציתי לשתף אותך שאני כל כך שמחה שהלכתי על התהליך איתך 🥹<br>למדת להכיר אותי על ידי שאלות כלליות ומעמיקות. הרגשתי שאתה נותן לי עוד נקודות למחשבה על דברים שנגענו בהם. בזכותך למדתי לפרגן לעצמי ולהרגש עם עצמי בטוחה יותר 🫶🏼<br>לגמרייייי הולכת להמליץ עלייך 🙏</blockquote>
+    <blockquote>מאז תחילת התהליך אני מרגיש יותר מחובר וקשוב לעצמי, מרגיש שאני ער ומודע לחוויות שעוברות עליי ואני יכול להתבונן בהן ולא להיות ביקורתי כלפיהן. המרחב שנוצר היה סביבה מקבלת וניטרלית שבה אני מרגיש בנוח להיפתח ולדבר בצורה שמאפשרת לי להיות פתוח וכנה, תודה רבה רבה על הכל 😊🙏🏻</blockquote>
+    <blockquote>תודה רבה עליך ועל המרחב שיצרת, זה היה משחרר ובעיקר מחזק ומהדק את הקשר שלי עם עצמי.<br>תודה שהיית שם בשבילי.</blockquote>
+  </div>
+</div></section>
+
+<section><div class="w about">
+  <div class="blob"><img src="assets/lotem-portrait.webp" width="800" height="767" loading="lazy" alt="לטם כהן גיליס צוחק למצלמה"></div>
+  <div>
+    <h2>קרקע בטוחה, <b>עם כלים</b></h2>
+    <p>מעל שלוש שנות ניסיון בעולם ההתפתחות הרגשית. ב-2024 פתחתי את הקליניקה שלי בתל אביב.</p>
+    <ul>
+      <li>אימון הוליסטי רגשי, בוגר מכללת רידמן</li>
+      <li>התמחות במערכות יחסים, אהבה ויצירת זוגיות</li>
+      <li>אימון וייעוץ זוגי, תקשורת מקרבת</li>
+      <li>ויסות סטרס, טראומה ופוסט טראומה</li>
+      <li>הוראת יוגה RYT-500 ונשימה מודעת</li>
+    </ul>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="w">
+  <h2>שאלות ותשובות</h2>
+  <div class="faqs">
+    <div><h3>אימון ליצירת זוגיות</h3>
+      <details><summary>האם אמצא זוגיות בסוף התהליך?</summary><p>אי אפשר להגדיר תהליך כזה בזמן ויעד. המיקוד הוא בהכנה תודעתית ומעשית: מאתרים ומשחררים את החסמים והאמונות שמעכבים אותך, ובונים הרגלים שיתמכו בך ליצור זוגיות ולהרגיש ביטחון בעצמך ובדרך הזו.</p></details>
+      <details><summary>לא ברור לי מה באמת מונע ממני להיכנס לזוגיות</summary><p>כל כך הרבה מאיתנו מסתובבים עם התחושה הזו, ואני רוצה לנרמל אותה. משם נולד התהליך: ללמוד את עצמך, להכיר את האמונות והחסמים שלך, ולשנות את מה שלא משרת אותך.</p></details>
+      <details><summary>עברתי גירושין. התהליך יתאים לי?</summary><p>כן. גירושין הם הזדמנות לדייק ולהבין את עצמך טוב יותר: מה חשוב לך לקראת הזוגיות הבאה, באיזה פרטנר או פרטנרית תרצו לבחור, ומה למדתם. זה בדיוק מה שנעשה בתהליך.</p></details>
+      <details><summary>כמה מפגשים צריך כדי לראות שינוי?</summary><p>כל אדם מרגיש אחרת. השינוי מושפע מהתרגול ומההטמעה מחוץ לקליניקה, ומהמחויבות שלך לדרך.</p></details>
+    </div>
+    <div><h3>אימון וייעוץ זוגי</h3>
+      <details><summary>מה עושים באימון זוגי?</summary><p>עובדים עם כלים יישומיים לשיפור הזוגיות והתקשורת, יוצרים הבנה הדדית של צרכים ורגשות, בונים חזון משותף ומתמודדים עם קונפליקטים.</p></details>
+      <details><summary>ואם רק אחד מאיתנו רוצה את התהליך?</summary><p>חשוב ששניכם תגיעו מתוך רצון שלם, כי יש כאן עבודה משותפת. מי שמגיע מתוך ריצוי או התנגדות לא באמת יפיק את המיטב.</p></details>
+      <details><summary>אין לנו משבר גדול. יש לנו מה להרוויח?</summary><p>חד משמעית כן. אין סיבה לחכות למשבר כדי להעמיק את הזוגיות. היא משתנה כי אנחנו משתנים, וחשוב לתחזק אותה.</p></details>
+      <details><summary>אנחנו שוקלים להיפרד, וחוששים שזו תהיה טעות</summary><p>התהליך יעסוק ביצירת בהירות לגבי המשך הדרך שלכם. אעזור לכם להבין את התשובות, ולעשות צעדים שדרכם אפשר לבחון מה נכון לכם.</p></details>
+    </div>
+  </div>
+</div></section>
+
+<section class="green call" id="call"><div class="w g">
+  <div>
+    <h2>אפשר להתחיל <b>בקול שקט</b></h2>
+    <p>משאירים שם וטלפון, ואני חוזר אליכם לשיחה קצרה, ללא עלות. נכיר, תספרו לי קצת מה קורה, ונבדוק יחד אם זה מתאים.</p>
+    <p style="margin-top:18px">משך השיחה: <span class="ph">[כמה דקות]</span></p>
+  </div>
+  <form id="f">
+    <label for="n">שם</label><input type="text" id="n" name="name" autocomplete="name" required>
+    <label for="t">טלפון</label><input type="tel" id="t" name="phone" autocomplete="tel" inputmode="tel" required>
+    <fieldset><legend>במה מדובר?</legend>
+      <label><input type="radio" name="topic" value="single" checked>אימון ליצירת זוגיות</label>
+      <label><input type="radio" name="topic" value="couple">אימון וייעוץ זוגי</label>
+    </fieldset>
+    <label class="ok"><input type="checkbox" name="consent" required><span>אפשר לחזור אליי בטלפון. הפרטים נשמרים לפי <span class="ph">[קישור למדיניות פרטיות]</span></span></label>
+    <button class="btn" type="submit">לתיאום שיחת טלפון קצרה</button>
+    <p id="msg" role="status"></p>
+  </form>
+</div>
+<footer><div class="in"><div class="w"><span>לטם כהן גיליס</span><a href="mailto:lotemcg51@gmail.com">lotemcg51@gmail.com</a><a href="https://www.instagram.com/lotemcohengillis">אינסטגרם</a><a href="https://www.facebook.com/share/1HAQnDJq1b/">פייסבוק</a></div></div></footer>
+</section>
+</main>
+<div class="bar"><a class="btn" href="#call">לתיאום שיחת טלפון קצרה</a></div>
+<script>
+(function(){
+  /* TODO: form destination. Empty = the form says it is not connected and sends nothing. */
+  var ENDPOINT='';
+  var say=document.getElementById('say'),sw=[].slice.call(say.querySelectorAll('.sw button')),touched=false;
+  function mode(m){var h=m==='in';say.classList.toggle('heart',h);
+    sw.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.m===m)});
+    say.querySelectorAll('p.in').forEach(function(p){p.setAttribute('aria-hidden',!h)});
+    say.querySelectorAll('p.out').forEach(function(p){p.setAttribute('aria-hidden',h)});}
+  sw.forEach(function(b){b.addEventListener('click',function(){touched=true;mode(b.dataset.m)})});
+  mode('out');
+  document.querySelectorAll('[data-pick]').forEach(function(a){a.addEventListener('click',function(){document.querySelector('input[value='+a.dataset.pick+']').checked=true})});
+  if('IntersectionObserver' in window){
+    var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();setTimeout(function(){if(!touched)mode('in')},2200)}},{threshold:.7});
+    o.observe(say.querySelector('.pairs'));
+    var bar=document.querySelector('.bar'),s={};
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){s[e.target.id]=e.isIntersecting});bar.classList.toggle('on',!s.top&&!s.call)});
+    io.observe(document.getElementById('top'));io.observe(document.getElementById('call'));
+  }
+  var f=document.getElementById('f'),msg=document.getElementById('msg');
+  f.addEventListener('submit',function(e){e.preventDefault();
+    if(!ENDPOINT){msg.textContent='זו סקיצה: הטופס עוד לא מחובר, והפרטים לא נשלחו.';return}
+    var b=f.querySelector('button');b.disabled=true;
+    fetch(ENDPOINT,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;f.reset();msg.textContent='הפרטים נשלחו. אחזור אליכם בקרוב.'}).catch(function(){msg.textContent='השליחה לא הצליחה. נסו שוב, או כתבו לי למייל שבתחתית הדף.'}).then(function(){b.disabled=false});
+  });
+})();
+</script>
+</body>
+</html>
